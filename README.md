@@ -4,7 +4,7 @@ Drive any car like in Need for Speed or Asphalt 9. Pick Most Wanted, Heat, Unbou
 
 **Beta.** Nitro and all four handling styles run in the real game. Our test cars kept hitting the same wall before we could judge the drifting, so tell us how it feels.
 
-Tested on VODKA. We plan to focus on [Vodka Continued](https://codefloe.com/ClemEsBot1/vodka-continued) from here on, but haven't tested this mod there yet.
+Tested on VODKA. We plan to focus on Vodka Continued from here on, but haven't tested this mod there yet.
 
 | | Most Wanted | Heat | Unbound |
 | --- | --- | --- | --- |
